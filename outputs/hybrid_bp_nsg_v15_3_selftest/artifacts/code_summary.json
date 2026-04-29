@@ -1,0 +1,28 @@
+{
+  "family": "peg_ldpc_fallback",
+  "transport_k": 256,
+  "ldpc_k": 272,
+  "n_internal": 584,
+  "n_transmitted": 512,
+  "k": 272,
+  "m": 312,
+  "rate": 0.5,
+  "edges": 1437,
+  "avg_check_degree": 4.605769157409668,
+  "max_check_degree": 11,
+  "min_check_degree": 2,
+  "avg_variable_degree": 2.46061635017395,
+  "num_punctured_internal_positions": 72,
+  "num_transmitted_internal_positions": 512,
+  "metadata": {
+    "num_coded_bits": 512,
+    "target_coderate": 0.5,
+    "num_bits_per_symbol": 2,
+    "num_layers": 1,
+    "tb_size": 256,
+    "tb_crc_length": 16,
+    "has_outer_crc": true,
+    "pusch_channel_type": "PUSCH",
+    "source": "fallback_ldpc"
+  }
+}

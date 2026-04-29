@@ -1,0 +1,11 @@
+{
+  "epochs_requested": 20,
+  "stopped_epoch": 10,
+  "framework": "tensorflow",
+  "checkpoint": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/checkpoints/rescue_net_tf.weights.h5",
+  "best_checkpoint": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/checkpoints/rescue_net_tf.best.weights.h5",
+  "best_val_loss": 0.2394547845060761,
+  "best_epoch": 5,
+  "num_gpus": 1,
+  "notes": "v15.3 fixes v15.2 metric-key collision, uses stratified profile/SNR generation, lower rerank/weight loss pressure, early stopping, and bit-ordering recall metrics."
+}

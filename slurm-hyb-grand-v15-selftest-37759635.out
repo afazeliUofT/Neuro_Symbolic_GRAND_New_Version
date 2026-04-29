@@ -1,0 +1,132 @@
+pip 26.0.1 from /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/lib/python3.12/site-packages/pip (python 3.12)
+2026-04-28 11:23:30.611734: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 11:23:41.758661: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777400622.678023 4031160 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777400623.223074 4031160 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777400625.116161 4031160 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777400625.116236 4031160 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777400625.116240 4031160 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777400625.116244 4031160 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 11:23:45.364014: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[BOOTSTRAP] runtime dependency check:
+NO
+Looking in links: /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v4, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/generic, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic
+Obtaining file:///scratch/rsadve1/Neuro_Symbolic_GRAND
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: hybrid-bp-nsg-channel-aligned
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): started
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): finished with status 'done'
+  Created wheel for hybrid-bp-nsg-channel-aligned: filename=hybrid_bp_nsg_channel_aligned-15.3.0-0.editable-py3-none-any.whl size=3100 sha256=05c5fcd33dae19ef9ddb57df6082c23722993c870dd6a09104f4b70a507711e2
+  Stored in directory: /tmp/pip-ephem-wheel-cache-d_kikqn9/wheels/3d/d1/92/3f17e744b20096ee9e6e97ff3e4c91596643cba54e0bd495d8
+Successfully built hybrid-bp-nsg-channel-aligned
+Installing collected packages: hybrid-bp-nsg-channel-aligned
+  Attempting uninstall: hybrid-bp-nsg-channel-aligned
+    Found existing installation: hybrid-bp-nsg-channel-aligned 15.3.0
+    Not uninstalling hybrid-bp-nsg-channel-aligned at /scratch/rsadve1/Neuro_Symbolic_GRAND, outside environment /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv
+    Can't uninstall 'hybrid-bp-nsg-channel-aligned'. No files were found to uninstall.
+Successfully installed hybrid-bp-nsg-channel-aligned-15.3.0
+2026-04-28 11:24:07.263870: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 11:24:07.272711: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777400647.281562 4082366 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777400647.284143 4082366 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777400647.291657 4082366 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777400647.291703 4082366 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777400647.291707 4082366 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777400647.291710 4082366 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 11:24:07.294528: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+python: 3.12.4 (main, Jun 12 2024, 16:22:31) [GCC 13.3.0]
+numpy: 2.1.1
+yaml: 6.0.3
+scipy: 1.17.0
+tensorflow: 2.19.1
+sionna: 1.2.2
+{'hybrid_bp_nsg.__version__': '15.3.0', 'distribution_version': '15.3.0', 'python': '/home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/bin/python', 'cwd': '/scratch/rsadve1/Neuro_Symbolic_GRAND', 'CUDA_VISIBLE_DEVICES': None}
+{
+  "config": "configs/fir_hybrid_bp_nsg_selftest_v15.yaml",
+  "output_dir": "outputs/hybrid_bp_nsg_v15_3_selftest",
+  "target_basis": "bp",
+  "max_expanded_weight": 14,
+  "filter_by_target_weight": false,
+  "require_candidate_positive": false,
+  "candidate_bank_inject_oracle_positive": true,
+  "pattern_test_engine": "packed",
+  "early_accept_crc_valid": true,
+  "eval_profile_snr_db_grid": {
+    "AWGN": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "CDL_C": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ]
+  },
+  "eval_target_frame_errors": 10,
+  "eval_max_samples_per_point": 100,
+  "eval_adaptive_stop_decoder": "hybrid_bp_nsg",
+  "eval_checkpoint_every_samples": 20,
+  "data_profile_snr_db_grid": null,
+  "data_stratified_generation": null,
+  "data_stratified_profile_fracs": null,
+  "train_loss_weights": {
+    "bit": 1.0,
+    "segment": 0.2,
+    "weight": 0.2,
+    "standard_reachable": 0.2,
+    "expanded_reachable": 0.2,
+    "rescueable": 0.2,
+    "rerank": 0.2,
+    "rank": 0.1
+  },
+  "code": {
+    "family": "peg_ldpc_fallback",
+    "transport_k": 256,
+    "ldpc_k": 272,
+    "n_internal": 584,
+    "n_transmitted": 512,
+    "k": 272,
+    "m": 312,
+    "rate": 0.5,
+    "edges": 1437,
+    "avg_check_degree": 4.605769157409668,
+    "max_check_degree": 11,
+    "min_check_degree": 2,
+    "avg_variable_degree": 2.46061635017395,
+    "num_punctured_internal_positions": 72,
+    "num_transmitted_internal_positions": 512,
+    "metadata": {
+      "num_coded_bits": 512,
+      "target_coderate": 0.5,
+      "num_bits_per_symbol": 2,
+      "num_layers": 1,
+      "tb_size": 256,
+      "tb_crc_length": 16,
+      "has_outer_crc": true,
+      "pusch_channel_type": "PUSCH",
+      "source": "fallback_ldpc"
+    }
+  }
+}
+Code summary: {'family': 'peg_ldpc_fallback', 'transport_k': 256, 'ldpc_k': 272, 'n_internal': 584, 'n_transmitted': 512, 'k': 272, 'm': 312, 'rate': 0.5, 'edges': 1437, 'avg_check_degree': 4.605769157409668, 'max_check_degree': 11, 'min_check_degree': 2, 'avg_variable_degree': 2.46061635017395, 'num_punctured_internal_positions': 72, 'num_transmitted_internal_positions': 512, 'metadata': {'num_coded_bits': 512, 'target_coderate': 0.5, 'num_bits_per_symbol': 2, 'num_layers': 1, 'tb_size': 256, 'tb_crc_length': 16, 'has_outer_crc': True, 'pusch_channel_type': 'PUSCH', 'source': 'fallback_ldpc'}}
+profile=AWGN tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=AWGN modulation=QPSK perfect_csi=True equalizer=identity finite_llr=True
+BP selftest success=True iterations=3 syndrome_weight=0
+Feature selftest target_weight=0 candidate_pos=1
+Selftest complete.

@@ -1,0 +1,333 @@
+pip 26.0.1 from /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/lib/python3.12/site-packages/pip (python 3.12)
+2026-04-28 20:41:07.700196: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 20:41:19.133311: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777434079.893647 3026793 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777434080.376194 3026793 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777434082.095046 3026793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434082.095135 3026793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434082.095147 3026793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434082.095157 3026793 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 20:41:22.426114: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[BOOTSTRAP] runtime dependency check:
+NO
+Looking in links: /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v4, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/generic, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic
+Obtaining file:///scratch/rsadve1/Neuro_Symbolic_GRAND
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: hybrid-bp-nsg-channel-aligned
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): started
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): finished with status 'done'
+  Created wheel for hybrid-bp-nsg-channel-aligned: filename=hybrid_bp_nsg_channel_aligned-15.3.0-0.editable-py3-none-any.whl size=3100 sha256=b62bb12ca21871c91bc5973405f444fab3382b3e30de6d87b3bb4a3300cfff0e
+  Stored in directory: /tmp/pip-ephem-wheel-cache-vh5zl_36/wheels/3d/d1/92/3f17e744b20096ee9e6e97ff3e4c91596643cba54e0bd495d8
+Successfully built hybrid-bp-nsg-channel-aligned
+Installing collected packages: hybrid-bp-nsg-channel-aligned
+  Attempting uninstall: hybrid-bp-nsg-channel-aligned
+    Found existing installation: hybrid-bp-nsg-channel-aligned 15.3.0
+    Not uninstalling hybrid-bp-nsg-channel-aligned at /scratch/rsadve1/Neuro_Symbolic_GRAND, outside environment /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv
+    Can't uninstall 'hybrid-bp-nsg-channel-aligned'. No files were found to uninstall.
+Successfully installed hybrid-bp-nsg-channel-aligned-15.3.0
+2026-04-28 20:41:54.547288: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 20:41:54.560660: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777434114.572726 3026844 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777434114.576628 3026844 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777434114.588868 3026844 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434114.588912 3026844 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434114.588924 3026844 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434114.588934 3026844 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 20:41:54.592872: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+python: 3.12.4 (main, Jun 12 2024, 16:22:31) [GCC 13.3.0]
+numpy: 2.1.1
+yaml: 6.0.3
+scipy: 1.17.0
+tensorflow: 2.19.1
+sionna: 1.2.2
+{'hybrid_bp_nsg.__version__': '15.3.0', 'distribution_version': '15.3.0', 'python': '/home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/bin/python', 'cwd': '/scratch/rsadve1/Neuro_Symbolic_GRAND', 'CUDA_VISIBLE_DEVICES': '0'}
+2026-04-28 20:42:02.445485: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777434122.458391 3026883 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777434122.462355 3026883 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777434122.474498 3026883 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434122.474535 3026883 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434122.474547 3026883 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434122.474557 3026883 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+tensorflow: 2.19.1
+gpus: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-04-28 20:42:09.200819: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777434129.213968 3026894 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777434129.217992 3026894 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777434129.230278 3026894 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434129.230320 3026894 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434129.230331 3026894 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434129.230341 3026894 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 20:42:18.826695: W tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was 0.
+I0000 00:00:1777434138.826775 3026894 gpu_process_state.cc:208] Using CUDA malloc Async allocator for GPU: 0
+I0000 00:00:1777434138.856515 3026894 gpu_device.cc:2019] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 78751 MB memory:  -> device: 0, name: NVIDIA H100 80GB HBM3, pci bus id: 0000:0c:00.0, compute capability: 9.0
+{
+  "config": "configs/fir_hybrid_bp_nsg_full_v15.yaml",
+  "output_dir": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full",
+  "target_basis": "bp",
+  "max_expanded_weight": 32,
+  "filter_by_target_weight": true,
+  "require_candidate_positive": true,
+  "candidate_bank_inject_oracle_positive": true,
+  "pattern_test_engine": "packed",
+  "early_accept_crc_valid": true,
+  "eval_profile_snr_db_grid": {
+    "AWGN": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "CDL_C": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ]
+  },
+  "eval_target_frame_errors": 100,
+  "eval_max_samples_per_point": 60000,
+  "eval_adaptive_stop_decoder": "hybrid_bp_nsg",
+  "eval_checkpoint_every_samples": 500,
+  "data_profile_snr_db_grid": {
+    "AWGN": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "CDL_C": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ]
+  },
+  "data_stratified_generation": true,
+  "data_stratified_profile_fracs": {
+    "AWGN": 0.6,
+    "CDL_C": 0.4
+  },
+  "train_loss_weights": {
+    "bit": 1.0,
+    "segment": 0.1,
+    "weight": 0.0,
+    "standard_reachable": 0.03,
+    "expanded_reachable": 0.02,
+    "rescueable": 0.06,
+    "rerank": 0.25,
+    "rank": 0.02
+  },
+  "code": {
+    "family": "sionna_nr_pusch_ldpc",
+    "transport_k": 256,
+    "ldpc_k": 272,
+    "n_internal": 584,
+    "n_transmitted": 512,
+    "k": 272,
+    "m": 312,
+    "rate": 0.5,
+    "edges": 1852,
+    "avg_check_degree": 5.935897350311279,
+    "max_check_degree": 8,
+    "min_check_degree": 4,
+    "avg_variable_degree": 3.1712329387664795,
+    "num_punctured_internal_positions": 72,
+    "num_transmitted_internal_positions": 512,
+    "metadata": {
+      "num_coded_bits": 512,
+      "target_coderate": 0.5,
+      "num_bits_per_symbol": 2,
+      "num_layers": 1,
+      "tb_size": 256,
+      "tb_crc_length": 16,
+      "has_outer_crc": true,
+      "pusch_channel_type": "PUSCH",
+      "source": "sionna_ldpc5g_pruned_pcm",
+      "cb_size": 272,
+      "ldpc_k_property": 360,
+      "bg": "bg2",
+      "z": 36,
+      "output_perm_inv_size": 512,
+      "interleaver_validated": true
+    }
+  }
+}
+2026-04-28 20:42:22.945337: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777434142.958394 3026946 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777434142.962446 3026946 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777434142.974701 3026946 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434142.974744 3026946 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434142.974756 3026946 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434142.974766 3026946 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 20:42:28.783592: W tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was 0.
+I0000 00:00:1777434148.783684 3026946 gpu_process_state.cc:208] Using CUDA malloc Async allocator for GPU: 0
+I0000 00:00:1777434148.784753 3026946 gpu_device.cc:2019] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 78751 MB memory:  -> device: 0, name: NVIDIA H100 80GB HBM3, pci bus id: 0000:0c:00.0, compute capability: 9.0
+2026-04-28 20:42:28.884699: E tensorflow/core/util/util.cc:131] oneDNN supports DT_HALF only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+{
+  "config": "configs/fir_hybrid_bp_nsg_full_v15.yaml",
+  "mixed_policy": "<DTypePolicy \"mixed_bfloat16\">",
+  "gpus": [
+    "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')"
+  ],
+  "n": 584,
+  "m": 312,
+  "outputs": {
+    "bit_logits": {
+      "shape": [
+        2,
+        584
+      ],
+      "dtype": "float32"
+    },
+    "segment_logits": {
+      "shape": [
+        2,
+        8
+      ],
+      "dtype": "float32"
+    },
+    "weight_logits": {
+      "shape": [
+        2,
+        49
+      ],
+      "dtype": "float32"
+    },
+    "standard_logits": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32"
+    },
+    "expanded_logits": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32"
+    },
+    "rescue_logits": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32"
+    },
+    "packet_embedding": {
+      "shape": [
+        2,
+        96
+      ],
+      "dtype": "float32"
+    },
+    "candidate_scores": {
+      "shape": [
+        2,
+        16
+      ],
+      "dtype": "float32"
+    }
+  }
+}
+Model forward check passed.
+=== V15 DATASET SANITY PROBE ===
+output: outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full
+npz_files: 183
+
+--- split train ---
+samples: 35110
+target_weight_hist_top: [(1, 3222), (2, 2008), (3, 1649), (4, 1394), (5, 1274), (6, 1253), (9, 1187), (11, 1175), (8, 1173), (7, 1153), (10, 1119), (13, 1087), (12, 1075), (14, 1005), (20, 1004), (15, 1003), (21, 965), (19, 954), (17, 937), (18, 929), (16, 872), (22, 851), (27, 838), (30, 799), (23, 797), (28, 790), (25, 788), (29, 774), (26, 774), (32, 767)]
+target_weight_q0.00=1
+target_weight_q0.25=5
+target_weight_q0.50=12
+target_weight_q0.75=21
+target_weight_q0.90=28
+target_weight_q0.95=30
+target_weight_q0.99=32
+target_weight_q1.00=32
+standard_reachable_rate: 0.43953289661065226 positives: 15432 n: 35110
+expanded_reachable_rate: 1.0 positives: 35110 n: 35110
+rescueable_rate: 0.5604671033893478 positives: 19678 n: 35110
+candidate_any_positive_rate: 1.0 positives: 35110 n: 35110
+candidate_top1_positive_rate: 0.9122187410994019 positives: 32028 n: 35110
+candidate_pos_total: 35110 candidate_valid_total: 38848 avg_valid_candidates: 1.1064653944745086
+snr_hist: [(2.0, 6480), (1.5, 5184), (2.5, 4320), (1.0, 3888), (6.0, 3600), (8.0, 3600), (10.0, 2880), (12.0, 2160), (14.0, 1440), (3.0, 838), (16.0, 720)]
+profile_hist: [(0, 20710), (1, 14400)]
+
+--- split val ---
+samples: 7039
+target_weight_hist_top: [(1, 653), (2, 423), (4, 323), (3, 305), (5, 246), (12, 242), (7, 242), (6, 236), (11, 227), (10, 223), (15, 214), (13, 212), (8, 209), (9, 204), (14, 197), (17, 193), (16, 192), (21, 187), (22, 187), (20, 187), (19, 186), (23, 174), (18, 172), (29, 169), (25, 163), (28, 162), (31, 161), (27, 159), (26, 158), (32, 151)]
+target_weight_q0.00=1
+target_weight_q0.25=5
+target_weight_q0.50=12
+target_weight_q0.75=22
+target_weight_q0.90=28
+target_weight_q0.95=30
+target_weight_q0.99=32
+target_weight_q1.00=32
+standard_reachable_rate: 0.43528910356584744 positives: 3064 n: 7039
+expanded_reachable_rate: 1.0 positives: 7039 n: 7039
+rescueable_rate: 0.5647108964341526 positives: 3975 n: 7039
+candidate_any_positive_rate: 1.0 positives: 7039 n: 7039
+candidate_top1_positive_rate: 0.9134820286972581 positives: 6430 n: 7039
+candidate_pos_total: 7039 candidate_valid_total: 7788 avg_valid_candidates: 1.10640716010797
+snr_hist: [(2.0, 1296), (1.5, 1037), (2.5, 864), (1.0, 777), (6.0, 720), (8.0, 720), (10.0, 576), (12.0, 432), (14.0, 288), (3.0, 185), (16.0, 144)]
+profile_hist: [(0, 4159), (1, 2880)]
+
+[DONE] Dataset sanity passed.
+2026-04-28 20:43:07.575503: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777434187.588178 3027077 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777434187.592069 3027077 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777434187.604199 3027077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434187.604238 3027077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434187.604250 3027077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777434187.604260 3027077 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 20:43:13.842043: W tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was 0.
+I0000 00:00:1777434193.842128 3027077 gpu_process_state.cc:208] Using CUDA malloc Async allocator for GPU: 0
+I0000 00:00:1777434193.843213 3027077 gpu_device.cc:2019] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 78751 MB memory:  -> device: 0, name: NVIDIA H100 80GB HBM3, pci bus id: 0000:0c:00.0, compute capability: 9.0
+2026-04-28 20:43:18.201833: E tensorflow/core/util/util.cc:131] oneDNN supports DT_HALF only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+TensorFlow version=2.19.1 GPUs=[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')] mixed_policy=<DTypePolicy "mixed_bfloat16">
+Epoch 1 | train_loss=0.2988 val_loss=0.2570 cand_top1=0.9975 rescue_acc=0.9593 bitR64=1.0000 gpu=1
+New best checkpoint at epoch 1 val_loss=0.257019
+Epoch 2 | train_loss=0.2502 val_loss=0.2533 cand_top1=0.9985 rescue_acc=0.9677 bitR64=1.0000 gpu=1
+New best checkpoint at epoch 2 val_loss=0.253333
+Epoch 3 | train_loss=0.2437 val_loss=0.2547 cand_top1=0.9993 rescue_acc=0.9630 bitR64=1.0000 gpu=1
+Epoch 4 | train_loss=0.2395 val_loss=0.2528 cand_top1=0.9996 rescue_acc=0.9570 bitR64=1.0000 gpu=1
+Epoch 5 | train_loss=0.2368 val_loss=0.2395 cand_top1=0.9999 rescue_acc=0.9650 bitR64=1.0000 gpu=1
+New best checkpoint at epoch 5 val_loss=0.239455
+Epoch 6 | train_loss=0.2347 val_loss=0.2546 cand_top1=1.0000 rescue_acc=0.9455 bitR64=1.0000 gpu=1
+Epoch 7 | train_loss=0.2331 val_loss=0.2470 cand_top1=1.0000 rescue_acc=0.9618 bitR64=1.0000 gpu=1
+Epoch 8 | train_loss=0.2311 val_loss=0.2395 cand_top1=1.0000 rescue_acc=0.9678 bitR64=1.0000 gpu=1
+Epoch 9 | train_loss=0.2295 val_loss=0.2427 cand_top1=1.0000 rescue_acc=0.9628 bitR64=1.0000 gpu=1
+Epoch 10 | train_loss=0.2282 val_loss=0.2485 cand_top1=1.0000 rescue_acc=0.9495 bitR64=1.0000 gpu=1
+Early stopping at epoch 10; best_epoch=5 best_val_loss=0.239455
+{
+  "epochs_requested": 20,
+  "stopped_epoch": 10,
+  "framework": "tensorflow",
+  "checkpoint": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/checkpoints/rescue_net_tf.weights.h5",
+  "best_checkpoint": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/checkpoints/rescue_net_tf.best.weights.h5",
+  "best_val_loss": 0.2394547845060761,
+  "best_epoch": 5,
+  "num_gpus": 1,
+  "notes": "v15.3 fixes v15.2 metric-key collision, uses stratified profile/SNR generation, lower rerank/weight loss pressure, early stopping, and bit-ordering recall metrics."
+}

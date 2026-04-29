@@ -1,0 +1,756 @@
+pip 26.0.1 from /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/lib/python3.12/site-packages/pip (python 3.12)
+2026-04-28 13:06:19.647787: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 13:06:30.394054: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406791.921369 2890220 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406792.801963 2890220 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406795.661784 2890220 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406795.661870 2890220 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406795.661880 2890220 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406795.661887 2890220 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:06:36.295474: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[BOOTSTRAP] runtime dependency check:
+NO
+Looking in links: /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v4, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/generic, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic
+Obtaining file:///scratch/rsadve1/Neuro_Symbolic_GRAND
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: hybrid-bp-nsg-channel-aligned
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): started
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): finished with status 'done'
+  Created wheel for hybrid-bp-nsg-channel-aligned: filename=hybrid_bp_nsg_channel_aligned-15.3.0-0.editable-py3-none-any.whl size=3100 sha256=53d41a61f5525ccd1d81e588a87a5da9e3c013bc82f9c4650bccec4dabeda2af
+  Stored in directory: /tmp/pip-ephem-wheel-cache-6ehe9r2v/wheels/3d/d1/92/3f17e744b20096ee9e6e97ff3e4c91596643cba54e0bd495d8
+Successfully built hybrid-bp-nsg-channel-aligned
+Installing collected packages: hybrid-bp-nsg-channel-aligned
+  Attempting uninstall: hybrid-bp-nsg-channel-aligned
+    Found existing installation: hybrid-bp-nsg-channel-aligned 15.3.0
+    Not uninstalling hybrid-bp-nsg-channel-aligned at /scratch/rsadve1/Neuro_Symbolic_GRAND, outside environment /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv
+    Can't uninstall 'hybrid-bp-nsg-channel-aligned'. No files were found to uninstall.
+Successfully installed hybrid-bp-nsg-channel-aligned-15.3.0
+2026-04-28 13:07:00.268371: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 13:07:00.277099: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406820.285581 2899084 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406820.288194 2899084 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406820.295714 2899084 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406820.295756 2899084 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406820.295760 2899084 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406820.295763 2899084 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:00.298556: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+python: 3.12.4 (main, Jun 12 2024, 16:22:31) [GCC 13.3.0]
+numpy: 2.1.1
+yaml: 6.0.3
+scipy: 1.17.0
+tensorflow: 2.19.1
+sionna: 1.2.2
+{'hybrid_bp_nsg.__version__': '15.3.0', 'distribution_version': '15.3.0', 'python': '/home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/bin/python', 'cwd': '/scratch/rsadve1/Neuro_Symbolic_GRAND', 'CUDA_VISIBLE_DEVICES': None}
+2026-04-28 13:07:06.177550: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 13:07:06.188533: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406826.198205 2899707 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406826.201239 2899707 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406826.210560 2899707 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406826.210597 2899707 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406826.210601 2899707 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406826.210605 2899707 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:06.213998: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+python: 3.12.4 (main, Jun 12 2024, 16:22:31) [GCC 13.3.0]
+numpy: 2.1.1
+yaml: 6.0.3
+scipy: 1.17.0
+tensorflow: 2.19.1
+sionna: 1.2.2
+2026-04-28 13:07:11.680042: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 13:07:11.688537: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406831.696608 2900178 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406831.699108 2900178 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406831.706511 2900178 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406831.706536 2900178 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406831.706540 2900178 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406831.706543 2900178 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:11.709165: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-04-28 13:07:19.860215: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+{
+  "config": "configs/fir_hybrid_bp_nsg_full_v15.yaml",
+  "output_dir": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full",
+  "target_basis": "bp",
+  "max_expanded_weight": 32,
+  "filter_by_target_weight": true,
+  "require_candidate_positive": true,
+  "candidate_bank_inject_oracle_positive": true,
+  "pattern_test_engine": "packed",
+  "early_accept_crc_valid": true,
+  "eval_profile_snr_db_grid": {
+    "AWGN": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "CDL_C": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ]
+  },
+  "eval_target_frame_errors": 100,
+  "eval_max_samples_per_point": 60000,
+  "eval_adaptive_stop_decoder": "hybrid_bp_nsg",
+  "eval_checkpoint_every_samples": 500,
+  "data_profile_snr_db_grid": {
+    "AWGN": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "CDL_C": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ]
+  },
+  "data_stratified_generation": true,
+  "data_stratified_profile_fracs": {
+    "AWGN": 0.6,
+    "CDL_C": 0.4
+  },
+  "train_loss_weights": {
+    "bit": 1.0,
+    "segment": 0.1,
+    "weight": 0.0,
+    "standard_reachable": 0.03,
+    "expanded_reachable": 0.02,
+    "rescueable": 0.06,
+    "rerank": 0.25,
+    "rank": 0.02
+  },
+  "code": {
+    "family": "sionna_nr_pusch_ldpc",
+    "transport_k": 256,
+    "ldpc_k": 272,
+    "n_internal": 584,
+    "n_transmitted": 512,
+    "k": 272,
+    "m": 312,
+    "rate": 0.5,
+    "edges": 1852,
+    "avg_check_degree": 5.935897350311279,
+    "max_check_degree": 8,
+    "min_check_degree": 4,
+    "avg_variable_degree": 3.1712329387664795,
+    "num_punctured_internal_positions": 72,
+    "num_transmitted_internal_positions": 512,
+    "metadata": {
+      "num_coded_bits": 512,
+      "target_coderate": 0.5,
+      "num_bits_per_symbol": 2,
+      "num_layers": 1,
+      "tb_size": 256,
+      "tb_crc_length": 16,
+      "has_outer_crc": true,
+      "pusch_channel_type": "PUSCH",
+      "source": "sionna_ldpc5g_pruned_pcm",
+      "cb_size": 272,
+      "ldpc_k_property": 360,
+      "bg": "bg2",
+      "z": 36,
+      "output_perm_inv_size": 512,
+      "interleaver_validated": true
+    }
+  }
+}
+2026-04-28 13:07:22.919041: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 13:07:22.927696: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406842.935790 2900441 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406842.938279 2900441 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406842.945591 2900441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406842.945633 2900441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406842.945637 2900441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406842.945640 2900441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:22.948237: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-04-28 13:07:26.890399: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+profile=AWGN tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=AWGN modulation=QPSK perfect_csi=True equalizer=identity finite_llr=True
+profile=CDL_C tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=SIONNA_CDL_C modulation=QPSK perfect_csi=True equalizer=one_tap_perfect_csi finite_llr=True
+2026-04-28 13:07:30.999195: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406851.010268 2901221 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406851.012770 2901221 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406851.020169 2901221 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406851.020202 2901221 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406851.020224 2901221 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406851.020227 2901221 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:34.014050: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+generation_cuda_visible: -1
+generation_nvidia_visible: none
+code_family: sionna_nr_pusch_ldpc
+transport_k: 256
+ldpc_k: 272
+n_internal: 584
+n_transmitted: 512
+profiles: ['AWGN', 'CDL_C']
+profile=AWGN tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=AWGN modulation=QPSK perfect_csi=True equalizer=identity finite_llr=True
+profile=CDL_C tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=SIONNA_CDL_C modulation=QPSK perfect_csi=True equalizer=one_tap_perfect_csi finite_llr=True
+Stratified generation plan split=train:
+  profile=AWGN snr=+1.0 count=3888
+  profile=AWGN snr=+1.5 count=5184
+  profile=AWGN snr=+2.0 count=6480
+  profile=AWGN snr=+2.5 count=4320
+  profile=AWGN snr=+3.0 count=1728
+  profile=CDL_C snr=+6.0 count=3600
+  profile=CDL_C snr=+8.0 count=3600
+  profile=CDL_C snr=+10.0 count=2880
+  profile=CDL_C snr=+12.0 count=2160
+  profile=CDL_C snr=+14.0 count=1440
+  profile=CDL_C snr=+16.0 count=720
+Stratified generation plan split=val:
+  profile=AWGN snr=+1.0 count=777
+  profile=AWGN snr=+1.5 count=1037
+  profile=AWGN snr=+2.0 count=1296
+  profile=AWGN snr=+2.5 count=864
+  profile=AWGN snr=+3.0 count=346
+  profile=CDL_C snr=+6.0 count=720
+  profile=CDL_C snr=+8.0 count=720
+  profile=CDL_C snr=+10.0 count=576
+  profile=CDL_C snr=+12.0 count=432
+  profile=CDL_C snr=+14.0 count=288
+  profile=CDL_C snr=+16.0 count=144
+Parallel generation with 32 workers
+2026-04-28 13:07:35.675833: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406855.708982 2901429 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406855.719681 2901429 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:35.775970: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+W0000 00:00:1777406855.794148 2901429 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406855.794208 2901429 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406855.794212 2901429 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406855.794216 2901429 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406855.808599 2901399 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406855.818295 2901399 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406855.884073 2901399 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406855.884182 2901399 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406855.884187 2901399 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406855.884191 2901399 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:35.932707: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:35.958986: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406855.959032 2901421 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406855.967399 2901421 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406855.985168 2901422 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406855.993981 2901422 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406856.021031 2901421 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.021088 2901421 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.021093 2901421 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.021097 2901421 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:36.021357: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.039760: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.048700 2901433 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+W0000 00:00:1777406856.049877 2901422 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.049945 2901422 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.049950 2901422 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.049954 2901422 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+E0000 00:00:1777406856.056875 2901433 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.064096 2901411 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.070543 2901411 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.075513: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.075784: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.099502 2901437 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.099653 2901412 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+W0000 00:00:1777406856.106089 2901433 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.106153 2901433 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.106158 2901433 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.106161 2901433 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+E0000 00:00:1777406856.108258 2901437 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.108436 2901412 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.117777: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+W0000 00:00:1777406856.122147 2901411 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.122195 2901411 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.122200 2901411 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.122203 2901411 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:36.122413: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.135063: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.144325 2901443 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-04-28 13:07:36.145890: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.146795 2901407 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-04-28 13:07:36.152668: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1777406856.152747 2901443 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.152774: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.152936: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.153047: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.153065: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.153129: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1777406856.154094 2901407 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.155676: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+W0000 00:00:1777406856.158955 2901412 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.158976 2901437 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.158990 2901412 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.159003 2901437 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.159006 2901412 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.159010 2901437 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.159014 2901412 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.159017 2901437 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.160212 2901426 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.167747 2901426 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.170031 2901441 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.176189 2901436 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.176459 2901444 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.176511 2901465 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.176661 2901473 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.176877 2901459 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.176926 2901450 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.177003 2901441 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.180239 2901448 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.183728 2901436 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.184106 2901465 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.184224 2901473 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.184351 2901459 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.184513 2901444 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.184614 2901450 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.188106 2901448 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.191251: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.191434: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.191598: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.191941: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.192098: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.192177: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.192244: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.195278: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+W0000 00:00:1777406856.203968 2901407 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204000 2901407 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204005 2901407 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204009 2901407 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204692 2901443 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204727 2901443 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204732 2901443 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.204736 2901443 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:36.216160: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.216711 2901446 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.216738 2901471 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.216939 2901430 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.216989 2901449 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+W0000 00:00:1777406856.219546 2901426 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.219576 2901426 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.219597 2901426 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.219602 2901426 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.220292 2901435 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.220962 2901445 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.220952 2901461 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.221681 2901480 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.224612 2901446 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.224629 2901430 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.224782 2901471 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.224796 2901449 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.227997 2901435 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.228657 2901461 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.228756 2901445 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406856.229389 2901441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.229431 2901441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.229436 2901441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.229439 2901441 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+E0000 00:00:1777406856.229751 2901480 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.234086: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-04-28 13:07:36.234135: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+W0000 00:00:1777406856.234940 2901436 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.234994 2901436 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.234999 2901436 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235003 2901436 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235604 2901465 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235634 2901465 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235639 2901465 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235644 2901465 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235721 2901444 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235756 2901444 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235761 2901444 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235764 2901444 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235796 2901450 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235830 2901450 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235835 2901450 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235839 2901450 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235838 2901459 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235866 2901459 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235871 2901459 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.235874 2901459 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.236838 2901473 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.236871 2901473 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.236877 2901473 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.236881 2901473 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.238810 2901448 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.238848 2901448 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.238853 2901448 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.238857 2901448 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.240418 2901453 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.247316 2901453 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+2026-04-28 13:07:36.255116: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.255227 2901423 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.255256 2901475 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777406856.260776 2901475 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+E0000 00:00:1777406856.260813 2901423 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406856.261755 2901449 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261784 2901449 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261789 2901449 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261793 2901449 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261809 2901430 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261833 2901430 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261838 2901430 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261831 2901435 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261843 2901430 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261857 2901435 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261864 2901435 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261864 2901446 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261885 2901435 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261899 2901446 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261905 2901446 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261909 2901446 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261904 2901471 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261927 2901471 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261932 2901471 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.261936 2901471 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262264 2901445 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262296 2901445 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262301 2901445 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262306 2901445 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262473 2901461 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262504 2901461 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262509 2901461 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.262513 2901461 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.265638 2901480 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.265684 2901480 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.265690 2901480 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.265694 2901480 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.270764 2901447 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+W0000 00:00:1777406856.271376 2901453 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.271454 2901453 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.271459 2901453 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.271463 2901453 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:36.271845: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+E0000 00:00:1777406856.274366 2901447 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406856.276175 2901475 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276175 2901423 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276205 2901475 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276219 2901423 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276223 2901475 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276228 2901423 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276232 2901475 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.276236 2901423 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777406856.281999 2901460 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+W0000 00:00:1777406856.284115 2901447 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.284186 2901447 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.284192 2901447 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.284197 2901447 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+E0000 00:00:1777406856.285013 2901460 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777406856.294173 2901460 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.294238 2901460 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.294244 2901460 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777406856.294248 2901460 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 13:07:42.747639: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.097292: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.118626: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.376164: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.447185: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.573759: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.609251: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.681005: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.717100: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.722917: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.746531: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.749870: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.897877: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.913246: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.952518: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.984645: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.988642: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:43.999317: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.000883: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.038216: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.051486: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.065266: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.089904: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.091946: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.110855: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.112652: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.113062: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.139191: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.145169: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.158699: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.159647: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+2026-04-28 13:07:44.198926: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1700, 'shards': 1, 'prefix': 'w029', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1731, 'shards': 1, 'prefix': 'w023', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1618, 'shards': 1, 'prefix': 'w016', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1688, 'shards': 1, 'prefix': 'w019', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1747, 'shards': 1, 'prefix': 'w024', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1754, 'shards': 1, 'prefix': 'w027', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1758, 'shards': 1, 'prefix': 'w030', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1745, 'shards': 1, 'prefix': 'w018', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1847, 'shards': 1, 'prefix': 'w021', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1900, 'shards': 1, 'prefix': 'w031', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1842, 'shards': 1, 'prefix': 'w017', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1916, 'shards': 1, 'prefix': 'w020', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1922, 'shards': 1, 'prefix': 'w022', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2021, 'shards': 1, 'prefix': 'w028', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1977, 'shards': 1, 'prefix': 'w025', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 138, 'attempted': 1606, 'shards': 1, 'prefix': 'w015', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2119, 'shards': 1, 'prefix': 'w026', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 184, 'attempted': 1466, 'shards': 1, 'prefix': 'w036', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2579, 'shards': 1, 'prefix': 'w001', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2623, 'shards': 1, 'prefix': 'w014', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2661, 'shards': 1, 'prefix': 'w007', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2684, 'shards': 1, 'prefix': 'w008', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2739, 'shards': 1, 'prefix': 'w010', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2805, 'shards': 1, 'prefix': 'w037', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1815, 'shards': 1, 'prefix': 'w032', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2785, 'shards': 1, 'prefix': 'w002', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1870, 'shards': 1, 'prefix': 'w033', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2883, 'shards': 1, 'prefix': 'w040', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2833, 'shards': 1, 'prefix': 'w011', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1847, 'shards': 1, 'prefix': 'w034', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2854, 'shards': 1, 'prefix': 'w044', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 1861, 'shards': 1, 'prefix': 'w035', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2892, 'shards': 1, 'prefix': 'w005', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2953, 'shards': 1, 'prefix': 'w041', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3212, 'shards': 1, 'prefix': 'w039', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2878, 'shards': 1, 'prefix': 'w004', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2891, 'shards': 1, 'prefix': 'w012', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3150, 'shards': 1, 'prefix': 'w038', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2890, 'shards': 1, 'prefix': 'w003', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2893, 'shards': 1, 'prefix': 'w013', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2974, 'shards': 1, 'prefix': 'w000', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2935, 'shards': 1, 'prefix': 'w047', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3095, 'shards': 1, 'prefix': 'w042', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3085, 'shards': 1, 'prefix': 'w045', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3030, 'shards': 1, 'prefix': 'w006', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3053, 'shards': 1, 'prefix': 'w009', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3485, 'shards': 1, 'prefix': 'w043', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3257, 'shards': 1, 'prefix': 'w046', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3353, 'shards': 1, 'prefix': 'w048', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2936, 'shards': 1, 'prefix': 'w049', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2824, 'shards': 1, 'prefix': 'w051', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2863, 'shards': 1, 'prefix': 'w052', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3095, 'shards': 1, 'prefix': 'w050', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3076, 'shards': 1, 'prefix': 'w054', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 230, 'attempted': 2775, 'shards': 1, 'prefix': 'w062', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3119, 'shards': 1, 'prefix': 'w055', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3257, 'shards': 1, 'prefix': 'w053', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2930, 'shards': 1, 'prefix': 'w058', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3225, 'shards': 1, 'prefix': 'w056', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3090, 'shards': 1, 'prefix': 'w059', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 2960, 'shards': 1, 'prefix': 'w061', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3372, 'shards': 1, 'prefix': 'w057', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 3338, 'shards': 1, 'prefix': 'w060', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 70, 'attempted': 5013, 'shards': 1, 'prefix': 'w080', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 15260, 'shards': 1, 'prefix': 'w067', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 15696, 'shards': 1, 'prefix': 'w071', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 16225, 'shards': 1, 'prefix': 'w064', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 15498, 'shards': 1, 'prefix': 'w078', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17162, 'shards': 1, 'prefix': 'w068', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 16641, 'shards': 1, 'prefix': 'w072', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 16544, 'shards': 1, 'prefix': 'w075', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 16771, 'shards': 1, 'prefix': 'w073', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17151, 'shards': 1, 'prefix': 'w069', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17623, 'shards': 1, 'prefix': 'w065', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17209, 'shards': 1, 'prefix': 'w063', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17049, 'shards': 1, 'prefix': 'w074', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17502, 'shards': 1, 'prefix': 'w070', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17622, 'shards': 1, 'prefix': 'w076', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17657, 'shards': 1, 'prefix': 'w077', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 17184, 'shards': 1, 'prefix': 'w079', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 19721, 'shards': 1, 'prefix': 'w066', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 100, 'attempted': 10096, 'shards': 1, 'prefix': 'w102', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 22253, 'shards': 1, 'prefix': 'w094', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 23051, 'shards': 1, 'prefix': 'w088', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 24666, 'shards': 1, 'prefix': 'w091', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 24530, 'shards': 1, 'prefix': 'w093', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 120, 'attempted': 114000, 'shards': 1, 'prefix': 'w087', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 25079, 'shards': 1, 'prefix': 'w089', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 24602, 'shards': 1, 'prefix': 'w095', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 25032, 'shards': 1, 'prefix': 'w090', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 25866, 'shards': 1, 'prefix': 'w092', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 23160, 'shards': 1, 'prefix': 'w098', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 124, 'attempted': 125000, 'shards': 1, 'prefix': 'w082', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 131, 'attempted': 125000, 'shards': 1, 'prefix': 'w085', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 113, 'attempted': 125000, 'shards': 1, 'prefix': 'w081', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 122, 'attempted': 125000, 'shards': 1, 'prefix': 'w083', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 23149, 'shards': 1, 'prefix': 'w101', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 117, 'attempted': 125000, 'shards': 1, 'prefix': 'w086', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 111, 'attempted': 125000, 'shards': 1, 'prefix': 'w084', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 25250, 'shards': 1, 'prefix': 'w097', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 25841, 'shards': 1, 'prefix': 'w096', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 27059, 'shards': 1, 'prefix': 'w099', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 26935, 'shards': 1, 'prefix': 'w109', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 28049, 'shards': 1, 'prefix': 'w100', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 29279, 'shards': 1, 'prefix': 'w112', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 29725, 'shards': 1, 'prefix': 'w106', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 29420, 'shards': 1, 'prefix': 'w104', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 29423, 'shards': 1, 'prefix': 'w110', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 31044, 'shards': 1, 'prefix': 'w107', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 31698, 'shards': 1, 'prefix': 'w108', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 31794, 'shards': 1, 'prefix': 'w111', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 32091, 'shards': 1, 'prefix': 'w103', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 100, 'attempted': 11776, 'shards': 1, 'prefix': 'w117', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 33881, 'shards': 1, 'prefix': 'w105', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 130, 'attempted': 15059, 'shards': 1, 'prefix': 'w129', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 28933, 'shards': 1, 'prefix': 'w113', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 27733, 'shards': 1, 'prefix': 'w114', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 27753, 'shards': 1, 'prefix': 'w115', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 2803, 'shards': 1, 'prefix': 'w148', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 31063, 'shards': 1, 'prefix': 'w118', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 2650, 'shards': 1, 'prefix': 'w149', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'val', 'kept': 27, 'attempted': 331, 'shards': 1, 'prefix': 'w151', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 30585, 'shards': 1, 'prefix': 'w116', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 2737, 'shards': 1, 'prefix': 'w150', 'profile': 'AWGN', 'snr_db': 1.0}
+Completed worker chunk: {'split': 'train', 'kept': 160, 'attempted': 24013, 'shards': 1, 'prefix': 'w138', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 1868, 'shards': 1, 'prefix': 'w152', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 1956, 'shards': 1, 'prefix': 'w153', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 1931, 'shards': 1, 'prefix': 'w154', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'val', 'kept': 37, 'attempted': 256, 'shards': 1, 'prefix': 'w156', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 31344, 'shards': 1, 'prefix': 'w130', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 33296, 'shards': 1, 'prefix': 'w119', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 1897, 'shards': 1, 'prefix': 'w155', 'profile': 'AWGN', 'snr_db': 1.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 32971, 'shards': 1, 'prefix': 'w120', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 46, 'attempted': 492, 'shards': 1, 'prefix': 'w162', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 3204, 'shards': 1, 'prefix': 'w157', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 3179, 'shards': 1, 'prefix': 'w158', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 3196, 'shards': 1, 'prefix': 'w159', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 3160, 'shards': 1, 'prefix': 'w160', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 32781, 'shards': 1, 'prefix': 'w123', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 32232, 'shards': 1, 'prefix': 'w128', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 33638, 'shards': 1, 'prefix': 'w122', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 3389, 'shards': 1, 'prefix': 'w161', 'profile': 'AWGN', 'snr_db': 2.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 33716, 'shards': 1, 'prefix': 'w127', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 33945, 'shards': 1, 'prefix': 'w125', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 34615, 'shards': 1, 'prefix': 'w124', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 114, 'attempted': 8295, 'shards': 1, 'prefix': 'w166', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 34524, 'shards': 1, 'prefix': 'w131', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 36510, 'shards': 1, 'prefix': 'w121', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 32061, 'shards': 1, 'prefix': 'w135', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 34767, 'shards': 1, 'prefix': 'w132', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 36061, 'shards': 1, 'prefix': 'w126', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 15784, 'shards': 1, 'prefix': 'w163', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 15669, 'shards': 1, 'prefix': 'w165', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 17727, 'shards': 1, 'prefix': 'w164', 'profile': 'AWGN', 'snr_db': 2.5}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 37956, 'shards': 1, 'prefix': 'w133', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 38396, 'shards': 1, 'prefix': 'w134', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'train', 'kept': 190, 'attempted': 33441, 'shards': 1, 'prefix': 'w144', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 38088, 'shards': 1, 'prefix': 'w136', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'val', 'kept': 55, 'attempted': 48000, 'shards': 1, 'prefix': 'w168', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'val', 'kept': 38, 'attempted': 7161, 'shards': 1, 'prefix': 'w181', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 38052, 'shards': 1, 'prefix': 'w142', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 40527, 'shards': 1, 'prefix': 'w137', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'val', 'kept': 76, 'attempted': 10909, 'shards': 1, 'prefix': 'w177', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 41226, 'shards': 1, 'prefix': 'w141', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 41624, 'shards': 1, 'prefix': 'w143', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 43410, 'shards': 1, 'prefix': 'w140', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 44064, 'shards': 1, 'prefix': 'w139', 'profile': 'CDL_C', 'snr_db': 14.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 46491, 'shards': 1, 'prefix': 'w145', 'profile': 'CDL_C', 'snr_db': 16.0}
+Completed worker chunk: {'split': 'val', 'kept': 220, 'attempted': 22803, 'shards': 1, 'prefix': 'w171', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'train', 'kept': 220, 'attempted': 45104, 'shards': 1, 'prefix': 'w147', 'profile': 'CDL_C', 'snr_db': 16.0}
+Completed worker chunk: {'split': 'val', 'kept': 220, 'attempted': 24251, 'shards': 1, 'prefix': 'w174', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 24897, 'shards': 1, 'prefix': 'w169', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 26658, 'shards': 1, 'prefix': 'w172', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'val', 'kept': 130, 'attempted': 125000, 'shards': 1, 'prefix': 'w167', 'profile': 'AWGN', 'snr_db': 3.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 26890, 'shards': 1, 'prefix': 'w170', 'profile': 'CDL_C', 'snr_db': 6.0}
+Completed worker chunk: {'split': 'val', 'kept': 182, 'attempted': 27444, 'shards': 1, 'prefix': 'w179', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'val', 'kept': 144, 'attempted': 27479, 'shards': 1, 'prefix': 'w182', 'profile': 'CDL_C', 'snr_db': 16.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 28999, 'shards': 1, 'prefix': 'w173', 'profile': 'CDL_C', 'snr_db': 8.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 31327, 'shards': 1, 'prefix': 'w175', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 31289, 'shards': 1, 'prefix': 'w176', 'profile': 'CDL_C', 'snr_db': 10.0}
+Completed worker chunk: {'split': 'train', 'kept': 250, 'attempted': 53701, 'shards': 1, 'prefix': 'w146', 'profile': 'CDL_C', 'snr_db': 16.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 38842, 'shards': 1, 'prefix': 'w178', 'profile': 'CDL_C', 'snr_db': 12.0}
+Completed worker chunk: {'split': 'val', 'kept': 250, 'attempted': 43079, 'shards': 1, 'prefix': 'w180', 'profile': 'CDL_C', 'snr_db': 14.0}
+Parallel generation complete: attempted=3829591 kept={'train': 35110, 'val': 7039}
+=== V15 DATASET SANITY PROBE ===
+output: outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full
+npz_files: 183
+
+--- split train ---
+samples: 35110
+target_weight_hist_top: [(1, 3222), (2, 2008), (3, 1649), (4, 1394), (5, 1274), (6, 1253), (9, 1187), (11, 1175), (8, 1173), (7, 1153), (10, 1119), (13, 1087), (12, 1075), (14, 1005), (20, 1004), (15, 1003), (21, 965), (19, 954), (17, 937), (18, 929), (16, 872), (22, 851), (27, 838), (30, 799), (23, 797), (28, 790), (25, 788), (29, 774), (26, 774), (32, 767)]
+target_weight_q0.00=1
+target_weight_q0.25=5
+target_weight_q0.50=12
+target_weight_q0.75=21
+target_weight_q0.90=28
+target_weight_q0.95=30
+target_weight_q0.99=32
+target_weight_q1.00=32
+standard_reachable_rate: 0.43953289661065226 positives: 15432 n: 35110
+expanded_reachable_rate: 1.0 positives: 35110 n: 35110
+rescueable_rate: 0.5604671033893478 positives: 19678 n: 35110
+candidate_any_positive_rate: 1.0 positives: 35110 n: 35110
+candidate_top1_positive_rate: 0.9122187410994019 positives: 32028 n: 35110
+candidate_pos_total: 35110 candidate_valid_total: 38848 avg_valid_candidates: 1.1064653944745086
+snr_hist: [(2.0, 6480), (1.5, 5184), (2.5, 4320), (1.0, 3888), (6.0, 3600), (8.0, 3600), (10.0, 2880), (12.0, 2160), (14.0, 1440), (3.0, 838), (16.0, 720)]
+profile_hist: [(0, 20710), (1, 14400)]
+
+--- split val ---
+samples: 7039
+target_weight_hist_top: [(1, 653), (2, 423), (4, 323), (3, 305), (5, 246), (12, 242), (7, 242), (6, 236), (11, 227), (10, 223), (15, 214), (13, 212), (8, 209), (9, 204), (14, 197), (17, 193), (16, 192), (21, 187), (22, 187), (20, 187), (19, 186), (23, 174), (18, 172), (29, 169), (25, 163), (28, 162), (31, 161), (27, 159), (26, 158), (32, 151)]
+target_weight_q0.00=1
+target_weight_q0.25=5
+target_weight_q0.50=12
+target_weight_q0.75=22
+target_weight_q0.90=28
+target_weight_q0.95=30
+target_weight_q0.99=32
+target_weight_q1.00=32
+standard_reachable_rate: 0.43528910356584744 positives: 3064 n: 7039
+expanded_reachable_rate: 1.0 positives: 7039 n: 7039
+rescueable_rate: 0.5647108964341526 positives: 3975 n: 7039
+candidate_any_positive_rate: 1.0 positives: 7039 n: 7039
+candidate_top1_positive_rate: 0.9134820286972581 positives: 6430 n: 7039
+candidate_pos_total: 7039 candidate_valid_total: 7788 avg_valid_candidates: 1.10640716010797
+snr_hist: [(2.0, 1296), (1.5, 1037), (2.5, 864), (1.0, 777), (6.0, 720), (8.0, 720), (10.0, 576), (12.0, 432), (14.0, 288), (3.0, 185), (16.0, 144)]
+profile_hist: [(0, 4159), (1, 2880)]
+
+[DONE] Dataset sanity passed.
