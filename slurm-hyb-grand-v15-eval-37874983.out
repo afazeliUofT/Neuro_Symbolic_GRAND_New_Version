@@ -1,0 +1,431 @@
+pip 26.0.1 from /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/lib/python3.12/site-packages/pip (python 3.12)
+2026-04-28 21:45:49.567346: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 21:46:01.791697: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777437962.582136  815455 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777437962.975345  815455 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777437964.527440  815455 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437964.527513  815455 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437964.527524  815455 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437964.527535  815455 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 21:46:04.838107: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[BOOTSTRAP] runtime dependency check:
+NO
+Looking in links: /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v4, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/x86-64-v3, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/gentoo2023/generic, /cvmfs/soft.computecanada.ca/custom/python/wheelhouse/generic
+Obtaining file:///scratch/rsadve1/Neuro_Symbolic_GRAND
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: hybrid-bp-nsg-channel-aligned
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): started
+  Building editable for hybrid-bp-nsg-channel-aligned (pyproject.toml): finished with status 'done'
+  Created wheel for hybrid-bp-nsg-channel-aligned: filename=hybrid_bp_nsg_channel_aligned-15.3.0-0.editable-py3-none-any.whl size=3100 sha256=1f2d598573075ca8f269c64cbe036f45ffdefbca23f1b20fc4e4f805d256452f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-h9gpi_qm/wheels/3d/d1/92/3f17e744b20096ee9e6e97ff3e4c91596643cba54e0bd495d8
+Successfully built hybrid-bp-nsg-channel-aligned
+Installing collected packages: hybrid-bp-nsg-channel-aligned
+  Attempting uninstall: hybrid-bp-nsg-channel-aligned
+    Found existing installation: hybrid-bp-nsg-channel-aligned 15.3.0
+    Not uninstalling hybrid-bp-nsg-channel-aligned at /scratch/rsadve1/Neuro_Symbolic_GRAND, outside environment /home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv
+    Can't uninstall 'hybrid-bp-nsg-channel-aligned'. No files were found to uninstall.
+Successfully installed hybrid-bp-nsg-channel-aligned-15.3.0
+2026-04-28 21:46:29.824001: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-04-28 21:46:29.837184: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777437989.849466  815507 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777437989.853500  815507 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777437989.865935  815507 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437989.865975  815507 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437989.865986  815507 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437989.865996  815507 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 21:46:29.869998: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+python: 3.12.4 (main, Jun 12 2024, 16:22:31) [GCC 13.3.0]
+numpy: 2.1.1
+yaml: 6.0.3
+scipy: 1.17.0
+tensorflow: 2.19.1
+sionna: 1.2.2
+{'hybrid_bp_nsg.__version__': '15.3.0', 'distribution_version': '15.3.0', 'python': '/home/rsadve1/scratch/Neuro_Symbolic_GRAND/.venv/bin/python', 'cwd': '/scratch/rsadve1/Neuro_Symbolic_GRAND', 'CUDA_VISIBLE_DEVICES': '0'}
+2026-04-28 21:46:35.907753: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777437995.920943  815548 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777437995.925006  815548 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777437995.937524  815548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437995.937563  815548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437995.937575  815548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777437995.937585  815548 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+tensorflow: 2.19.1
+gpus: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-04-28 21:46:42.256850: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777438002.269909  815557 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777438002.273983  815557 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777438002.286467  815557 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438002.286513  815557 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438002.286525  815557 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438002.286535  815557 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 21:46:53.681185: W tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was 0.
+I0000 00:00:1777438013.681256  815557 gpu_process_state.cc:208] Using CUDA malloc Async allocator for GPU: 0
+I0000 00:00:1777438013.714588  815557 gpu_device.cc:2019] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 78751 MB memory:  -> device: 0, name: NVIDIA H100 80GB HBM3, pci bus id: 0000:4c:00.0, compute capability: 9.0
+{
+  "config": "configs/fir_hybrid_bp_nsg_full_v15.yaml",
+  "output_dir": "outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full",
+  "target_basis": "bp",
+  "max_expanded_weight": 32,
+  "filter_by_target_weight": true,
+  "require_candidate_positive": true,
+  "candidate_bank_inject_oracle_positive": true,
+  "pattern_test_engine": "packed",
+  "early_accept_crc_valid": true,
+  "eval_profile_snr_db_grid": {
+    "AWGN": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "CDL_C": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ]
+  },
+  "eval_target_frame_errors": 100,
+  "eval_max_samples_per_point": 60000,
+  "eval_adaptive_stop_decoder": "hybrid_bp_nsg",
+  "eval_checkpoint_every_samples": 500,
+  "data_profile_snr_db_grid": {
+    "AWGN": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "CDL_C": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ]
+  },
+  "data_stratified_generation": true,
+  "data_stratified_profile_fracs": {
+    "AWGN": 0.6,
+    "CDL_C": 0.4
+  },
+  "train_loss_weights": {
+    "bit": 1.0,
+    "segment": 0.1,
+    "weight": 0.0,
+    "standard_reachable": 0.03,
+    "expanded_reachable": 0.02,
+    "rescueable": 0.06,
+    "rerank": 0.25,
+    "rank": 0.02
+  },
+  "code": {
+    "family": "sionna_nr_pusch_ldpc",
+    "transport_k": 256,
+    "ldpc_k": 272,
+    "n_internal": 584,
+    "n_transmitted": 512,
+    "k": 272,
+    "m": 312,
+    "rate": 0.5,
+    "edges": 1852,
+    "avg_check_degree": 5.935897350311279,
+    "max_check_degree": 8,
+    "min_check_degree": 4,
+    "avg_variable_degree": 3.1712329387664795,
+    "num_punctured_internal_positions": 72,
+    "num_transmitted_internal_positions": 512,
+    "metadata": {
+      "num_coded_bits": 512,
+      "target_coderate": 0.5,
+      "num_bits_per_symbol": 2,
+      "num_layers": 1,
+      "tb_size": 256,
+      "tb_crc_length": 16,
+      "has_outer_crc": true,
+      "pusch_channel_type": "PUSCH",
+      "source": "sionna_ldpc5g_pruned_pcm",
+      "cb_size": 272,
+      "ldpc_k_property": 360,
+      "bg": "bg2",
+      "z": 36,
+      "output_perm_inv_size": 512,
+      "interleaver_validated": true
+    }
+  }
+}
+2026-04-28 21:46:57.562088: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777438017.574894  815611 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777438017.578854  815611 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777438017.591159  815611 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438017.591200  815611 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438017.591212  815611 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438017.591222  815611 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 21:47:02.893636: W tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was 0.
+I0000 00:00:1777438022.893713  815611 gpu_process_state.cc:208] Using CUDA malloc Async allocator for GPU: 0
+I0000 00:00:1777438022.894798  815611 gpu_device.cc:2019] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 78751 MB memory:  -> device: 0, name: NVIDIA H100 80GB HBM3, pci bus id: 0000:4c:00.0, compute capability: 9.0
+profile=AWGN tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=AWGN modulation=QPSK perfect_csi=True equalizer=identity finite_llr=True
+profile=CDL_C tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=SIONNA_CDL_C modulation=QPSK perfect_csi=True equalizer=one_tap_perfect_csi finite_llr=True
+2026-04-28 21:47:30.198961: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1777438050.211875  815786 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1777438050.215875  815786 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1777438050.228311  815786 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438050.228348  815786 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438050.228360  815786 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1777438050.228370  815786 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2026-04-28 21:47:35.706072: W tensorflow/core/common_runtime/gpu/gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was 0.
+I0000 00:00:1777438055.706149  815786 gpu_process_state.cc:208] Using CUDA malloc Async allocator for GPU: 0
+I0000 00:00:1777438055.707199  815786 gpu_device.cc:2019] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 78751 MB memory:  -> device: 0, name: NVIDIA H100 80GB HBM3, pci bus id: 0000:4c:00.0, compute capability: 9.0
+code_family: sionna_nr_pusch_ldpc
+transport_k: 256
+ldpc_k: 272
+n_internal: 584
+n_transmitted: 512
+profiles: ['AWGN', 'CDL_C']
+profile=AWGN tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=AWGN modulation=QPSK perfect_csi=True equalizer=identity finite_llr=True
+profile=CDL_C tx_len=512 llr_tx_len=512 llr_internal_len=584 channel_type=SIONNA_CDL_C modulation=QPSK perfect_csi=True equalizer=one_tap_perfect_csi finite_llr=True
+Loaded TensorFlow rescue network using weights=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/checkpoints/rescue_net_tf.best.weights.h5
+START profile=AWGN snr=1.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=AWGN snr=1.0 samples=179 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=AWGN snr=1.0 samples=179 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_AWGN/snr_+1.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 3 rows
+START profile=AWGN snr=2.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=AWGN snr=2.0 samples=1000 stop_decoder_errors=51 reason=running
+PROGRESS profile=AWGN snr=2.0 samples=1740 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=AWGN snr=2.0 samples=1740 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_AWGN/snr_+2.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 6 rows
+START profile=AWGN snr=3.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=AWGN snr=3.0 samples=1000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=2000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=3000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=4000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=5000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=6000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=7000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=8000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=9000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=10000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=11000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=12000 stop_decoder_errors=1 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=13000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=14000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=15000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=16000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=17000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=18000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=19000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=20000 stop_decoder_errors=2 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=21000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=22000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=23000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=24000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=25000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=26000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=27000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=28000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=29000 stop_decoder_errors=3 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=30000 stop_decoder_errors=4 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=31000 stop_decoder_errors=4 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=32000 stop_decoder_errors=6 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=33000 stop_decoder_errors=6 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=34000 stop_decoder_errors=6 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=35000 stop_decoder_errors=7 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=36000 stop_decoder_errors=7 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=37000 stop_decoder_errors=7 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=38000 stop_decoder_errors=7 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=39000 stop_decoder_errors=9 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=40000 stop_decoder_errors=9 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=41000 stop_decoder_errors=9 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=42000 stop_decoder_errors=9 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=43000 stop_decoder_errors=10 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=44000 stop_decoder_errors=10 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=45000 stop_decoder_errors=11 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=46000 stop_decoder_errors=11 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=47000 stop_decoder_errors=11 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=48000 stop_decoder_errors=11 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=49000 stop_decoder_errors=14 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=50000 stop_decoder_errors=15 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=51000 stop_decoder_errors=15 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=52000 stop_decoder_errors=15 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=53000 stop_decoder_errors=16 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=54000 stop_decoder_errors=16 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=55000 stop_decoder_errors=16 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=56000 stop_decoder_errors=16 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=57000 stop_decoder_errors=16 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=58000 stop_decoder_errors=17 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=59000 stop_decoder_errors=17 reason=running
+PROGRESS profile=AWGN snr=3.0 samples=60000 stop_decoder_errors=18 reason=max_samples
+Completed profile=AWGN snr=3.0 samples=60000 stop_decoder_errors=18 reason=max_samples summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_AWGN/snr_+3.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 9 rows
+START profile=AWGN snr=4.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=AWGN snr=4.0 samples=1000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=2000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=3000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=4000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=5000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=6000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=7000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=8000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=9000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=10000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=11000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=12000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=13000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=14000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=15000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=16000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=17000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=18000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=19000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=20000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=21000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=22000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=23000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=24000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=25000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=26000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=27000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=28000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=29000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=30000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=31000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=32000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=33000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=34000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=35000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=36000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=37000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=38000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=39000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=40000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=41000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=42000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=43000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=44000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=45000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=46000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=47000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=48000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=49000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=50000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=51000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=52000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=53000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=54000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=55000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=56000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=57000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=58000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=59000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=4.0 samples=60000 stop_decoder_errors=0 reason=max_samples
+Completed profile=AWGN snr=4.0 samples=60000 stop_decoder_errors=0 reason=max_samples summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_AWGN/snr_+4.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 12 rows
+START profile=AWGN snr=5.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=AWGN snr=5.0 samples=1000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=2000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=3000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=4000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=5000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=6000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=7000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=8000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=9000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=10000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=11000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=12000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=13000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=14000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=15000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=16000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=17000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=18000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=19000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=20000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=21000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=22000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=23000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=24000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=25000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=26000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=27000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=28000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=29000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=30000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=31000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=32000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=33000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=34000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=35000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=36000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=37000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=38000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=39000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=40000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=41000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=42000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=43000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=44000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=45000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=46000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=47000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=48000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=49000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=50000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=51000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=52000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=53000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=54000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=55000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=56000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=57000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=58000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=59000 stop_decoder_errors=0 reason=running
+PROGRESS profile=AWGN snr=5.0 samples=60000 stop_decoder_errors=0 reason=max_samples
+Completed profile=AWGN snr=5.0 samples=60000 stop_decoder_errors=0 reason=max_samples summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_AWGN/snr_+5.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 15 rows
+START profile=CDL_C snr=6.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=CDL_C snr=6.0 samples=231 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=CDL_C snr=6.0 samples=231 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_CDL_C/snr_+6.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 18 rows
+START profile=CDL_C snr=8.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=CDL_C snr=8.0 samples=223 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=CDL_C snr=8.0 samples=223 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_CDL_C/snr_+8.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 21 rows
+START profile=CDL_C snr=10.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=CDL_C snr=10.0 samples=236 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=CDL_C snr=10.0 samples=236 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_CDL_C/snr_+10.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 24 rows
+START profile=CDL_C snr=12.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=CDL_C snr=12.0 samples=252 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=CDL_C snr=12.0 samples=252 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_CDL_C/snr_+12.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 27 rows
+START profile=CDL_C snr=14.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=CDL_C snr=14.0 samples=244 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=CDL_C snr=14.0 samples=244 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_CDL_C/snr_+14.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 30 rows
+START profile=CDL_C snr=16.0 adaptive_stop_decoder=hybrid_bp_nsg target_frame_errors=100 max_samples=60000 existing_samples=0 existing_errors=0
+PROGRESS profile=CDL_C snr=16.0 samples=282 stop_decoder_errors=100 reason=target_frame_errors
+Completed profile=CDL_C snr=16.0 samples=282 stop_decoder_errors=100 reason=target_frame_errors summary=outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/profile_CDL_C/snr_+16.0dB/summary.csv
+Rebuilt evaluation_summary.csv with 33 rows
+Rebuilt evaluation_summary.csv with 33 rows
+Wrote outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/evaluation/evaluation_summary.csv and outputs/hybrid_bp_nsg_v15_3_pusch_cdl_balanced_full/reports/README.md
+[DONE] v15 resumable evaluation/report complete. Re-submit this same slurm if wall-time interrupted before all points completed.
